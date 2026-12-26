@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Node / Frontend
+node_modules/
+dist/
+build/
+.next/
+
+# Outputs & local datasets
+outputs/
+samples/raw/
+*.png
+*.jpg
+*.jpeg
+*.pdf
+!docs/**/*.png
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
