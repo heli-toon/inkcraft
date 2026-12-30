@@ -12,6 +12,7 @@ Fonts place rigid glyphs on a fixed grid. Even with random rotation or baseline 
 
 - **[Approach Comparison & Rankings](docs/APPROACHES.md)** — Detailed breakdown of all viable paths (Font + Jitter, Multi-Variant SVG Assembly, Stroke-Trajectory RNNs, Diffusion/Transformer Style Transfer, and the Recommended Hybrid Engine), ranked by **Difficulty**, **Time**, and **Output Quality**.
 - **[System Architecture & Roadmap](docs/ARCHITECTURE.md)** — The modular 6-component architecture, internal stroke/glyph data model, paper/ink rendering pipeline, mistake/cancellation layer, and 5-phase development roadmap.
+- **[Build Phases](Build-Phases.md)** — Step-by-step, checkable build plan from repo foundation through asset extraction, layout, strokes, paper/ink compositing, corrections, and release.
 
 ## Recommended Path (TL;DR)
 
